@@ -1,5 +1,5 @@
 {
-  "version": "1.0.0",
-  "url_descarga": "https://github.com/MaxysSystems/amp-updates/releases/download/v1.0.0/AMP.exe",
-  "notas": "Lanzamiento inicial de A.M.P — Administración de Mini Pedidos by Maxy's Systems."
+  "version": "1.1.0",
+  "download_url": "https://github.com/MaxysSystems/amp-updates/releases/download/v1.1.0/Instalador_AMP_v1.1.0.exe",
+  "notes": "- Desglose opcional y editable de IVA (%) en comprobantes PDF.\n- Campo de costo de envio/despacho en pedidos.\n- Boton directo para abrir chat de WhatsApp con el cliente.\n- Boton PDF disponible en Pedidos, Pagos e Historial.\n- Exportacion de reporte de ventas a Excel (.csv)."
 }
